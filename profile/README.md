@@ -2,7 +2,10 @@
 
 <img src="https://midad.solutions/share/en/home.jpg" alt="MIDAD" width="100%" />
 
-# MIDAD
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://midad.solutions/brand/lockup-color-on-dark.svg" />
+  <img src="https://midad.solutions/brand/lockup-color.svg" alt="MIDAD" width="360" />
+</picture>
 
 **Digital solutions for business: design, development, automation and data.**
 
